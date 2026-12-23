@@ -45,36 +45,45 @@
   }
   a { color: var(--accent); }
   footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 15px; }
+  .toc a + a { margin-left: 1.25em; }
 </style>
 </head>
 <body>
 <main>
-  <nav class="toc"><a href="#support">Support</a> · <a href="#privacy">Privacy Policy</a></nav>
+  <nav class="toc"><a href="#support">Support</a> <a href="#privacy">Privacy Policy</a></nav>
 
   <h1 id="support">Grain Support</h1>
   <p>Questions, problems or feedback about Grain: Photo Textures? Email <a href="mailto:arvinsoltanimotlagh@icloud.com?subject=Grain%20support">arvinsoltanimotlagh@icloud.com</a>.</p>
 
   <h2>Common questions</h2>
   <p><strong>Where is my copy?</strong> Open the Photos app and look in Recently Saved. Tap Edit, then Styles, to choose a texture.</p>
-  <p><strong>Why can't Grain add texture to a photo?</strong> Grain works with HEIC photos that include Photographic Styles data, which recent iPhones save. JPEG photos, screenshots and older photos don't have that data.</p>
-  <p><strong>Why is my Live Photo now a still?</strong> In this version, the copy of a Live Photo is saved as a still photo. Your original Live Photo is not changed.</p>
+  <p><strong>Which photos work?</strong> Almost any photo: HEIC, JPEG, PNG, TIFF, WebP and RAW, from iPhone, other phones and cameras, screenshots and downloads. Copies are saved as HEIC.</p>
+  <p><strong>Which iPhones work?</strong> Works on iPhone 15 and later. Older iPhones with iOS 27 may work too, but haven't been tested.</p>
+  <p><strong>Why does Soft Skin do nothing?</strong> Soft Skin appears in Styles and has no visible effect yet. Film, Grain and Glow work.</p>
+  <p><strong>Why can't Grain add texture to a photo?</strong> The photo may be too large for your iPhone's memory, or its file may be damaged. Grain tells you which. If a photo is in iCloud, check your connection and try again.</p>
+  <p><strong>Where are the photos I shared with Grain?</strong> Open Grain and they are there. If you don't use them, they are removed after 3 days.</p>
+  <p><strong>Why is my Live Photo now a still?</strong> The copy of a Live Photo is saved as a still photo. Your original Live Photo is not changed.</p>
   <p><strong>Is my original changed?</strong> No. Grain always saves a new copy and never edits or deletes your original.</p>
 
   <h1 id="privacy" class="section">Grain Privacy Policy</h1>
-  <p class="date">Effective 22 September 2026</p>
-
+  <p class="date">Effective 24 December 2026</p>
   <p class="summary">Grain: Photo Textures ("Grain") collects no personal data. It has no accounts, no analytics, no advertising and no tracking, and it makes no network requests.</p>
 
   <h2>Your photos</h2>
-  <p>Grain asks for access to your photo library so it can read the original of each photo you pick and save a new copy that offers texture styles in the Photos app. Your original photo is not changed.</p>
+  <p>You choose photos with the pickers built into iOS or send them from the share sheet. Grain receives only those photos. It asks for one permission, to add photos to your library, so it can save the new copies. Your original photo is not changed.</p>
   <ul>
     <li>Photos are processed entirely on your iPhone. Grain never uploads, shares or sends them anywhere.</li>
-    <li>Grain reads only the photos you pick and writes only the new copies it saves to your library.</li>
-    <li>If a photo is stored in iCloud Photos, iOS downloads the original to your iPhone so Grain can read it. That download is handled by Apple, not by Grain. If you use iCloud Photos, iOS may also sync the copies Grain saves, as it does for any photo in your library.</li>
+    <li>If a photo is stored in iCloud, iOS downloads it to your iPhone so Grain can read it. Apple handles that download. If you use iCloud Photos, iOS may also sync the copies Grain saves, as it does for any photo in your library.</li>
+    <li>Version 1.0 asked for access to your photo library. Later versions don't use that access. If you gave it, you can change it in the Settings app.</li>
   </ul>
 
   <h2>Data stored by the app</h2>
-  <p>The only thing Grain stores is a setting on your iPhone that remembers you have seen the introduction. It never leaves your device and is removed when you delete the app.</p>
+  <p>Everything Grain stores stays on your iPhone and is removed when you delete the app.</p>
+  <ul>
+    <li>A setting that remembers you have seen the introduction.</li>
+    <li>Temporary copies of the photos you pick, while Grain works on them. They are deleted when you are done with them. Anything left over is cleaned up when Grain opens.</li>
+    <li>Photos you send from the share sheet, in storage that only Grain and its share extension can use. They are deleted when their copies are saved or when you cancel. Photos you don't use are deleted after 3 days, the next time you open Grain or share photos with it.</li>
+  </ul>
 
   <h2>Third parties</h2>
   <p>Grain contains no third-party code, software development kits or services. No data is shared with or sold to anyone.</p>
